@@ -1,18 +1,15 @@
-name: Build Android APK 
-on:push:branches:
-  name: 
+name:
+  Build Android APK on:push:branches:
+name:
   Build Android APK on: 
 push:
-  branches:  [ main ] 
-
-  jobs:
-   
-  build: 
-  runs-on: 
-     ubuntu-latest steps: 
-     - name: 
-Checkout code uses: 
-     actions/checkout@v4 - name: Set up JDK 17uses: 
+branches: concurrency: [ main ]   
+jobs:build:runs -on: 
+  ubuntu-latest steps: 
+-name: 
+     Checkout code uses: 
+        actions/checkout@v4 - name: 
+Set up JDK 17uses: 
 actions/setup-java@v4 with:java-version:'17' distribution:'temurin' - name: 
 Grant execute permission for gradlew run: 
 
