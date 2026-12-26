@@ -1,0 +1,6 @@
+{
+  "name": "SpeedNet",
+  "description": "Real-time internet speed meter with strict 3-digit formatting, historical traffic graphs, CSV export, status bar toggle, and speed-aware data limit alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

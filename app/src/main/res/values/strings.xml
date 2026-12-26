@@ -1,0 +1,148 @@
+<resources>
+    <string name="app_name">SpeedNet</string>
+
+    <!-- Navigation -->
+    <string name="nav_meter">Meter</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Notification & Service -->
+    <string name="notification_channel_name">Live Speed Monitor</string>
+    <string name="notification_channel_description">Displays real-time combined download and upload speed in the quick panel and status bar.</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="notification_title_format">%1$s · %2$s</string>
+    <string name="notification_text_format">↓ %1$s   ↑ %2$s   • Total %3$s</string>
+    <string name="quick_tile_label">Speed Meter</string>
+
+    <!-- Meter Screen -->
+    <string name="meter_live_badge">LIVE</string>
+    <string name="meter_paused_badge">PAUSED</string>
+    <string name="meter_combined_label">COMBINED SPEED</string>
+    <string name="meter_download_label">Download</string>
+    <string name="meter_upload_label">Upload</string>
+    <string name="meter_peak_label">Session Peak</string>
+    <string name="meter_total_label">Session Total</string>
+    <string name="meter_view_compact">Compact</string>
+    <string name="meter_view_detail">Detail</string>
+    <string name="meter_interfaces_title">Active Interfaces</string>
+    <string name="meter_all_interfaces_hidden">All network interfaces are currently hidden. Enable at least one in Settings to resume measurement.</string>
+    <string name="meter_quick_panel_on">Status Bar Meter · ON</string>
+    <string name="meter_quick_panel_off">Status Bar Meter · OFF</string>
+    <string name="meter_status_bar_title">Status Bar Speed Meter</string>
+    <string name="meter_status_bar_on_desc">Live 3-digit speed visible on status bar &amp; quick panel</string>
+    <string name="meter_status_bar_off_desc">Hidden from status bar &amp; quick panel notification</string>
+    <string name="meter_toggle_on">ON</string>
+    <string name="meter_toggle_off">OFF</string>
+    <string name="meter_pause">Pause</string>
+    <string name="meter_resume">Resume</string>
+    <string name="meter_reset_session">Reset</string>
+    <string name="meter_no_data_hint">Waiting for network traffic samples…</string>
+
+    <!-- Stats Screen -->
+    <string name="stats_title">Traffic Statistics</string>
+    <string name="stats_subtitle">Historical usage, live speed graph &amp; CSV logs</string>
+    <string name="stats_chart_speed">Speed Rate</string>
+    <string name="stats_chart_usage">Data Usage</string>
+    <string name="stats_range_live">Live</string>
+    <string name="stats_range_1h">1H</string>
+    <string name="stats_range_24h">24H</string>
+    <string name="stats_range_7d">7D</string>
+    <string name="stats_series_combined">Total</string>
+    <string name="stats_series_download">Download</string>
+    <string name="stats_series_upload">Upload</string>
+    <string name="stats_series_both">Both</string>
+    <string name="stats_kpi_peak">Peak Speed</string>
+    <string name="stats_kpi_average">Avg Speed</string>
+    <string name="stats_kpi_downloaded">Downloaded</string>
+    <string name="stats_kpi_uploaded">Uploaded</string>
+    <string name="stats_historical_total_label">DATA USED IN %1$s</string>
+    <string name="stats_usage_breakdown_title">Historical Data Buckets</string>
+    <string name="stats_export_csv">Export CSV</string>
+    <string name="stats_export_range_csv">Export %1$s</string>
+    <string name="stats_export_all_csv">Export All</string>
+    <string name="stats_export_dialog_title">Export Network Logs to CSV</string>
+    <string name="stats_export_dialog_message">Choose whether to export all saved logs (%1$d samples) or only the selected %2$s range (%3$d samples).</string>
+    <string name="stats_share_csv">Share</string>
+    <string name="stats_clear_logs">Clear Logs</string>
+    <string name="stats_clear_dialog_title">Clear Traffic Logs?</string>
+    <string name="stats_clear_dialog_message">This will permanently remove all saved traffic history records from this device. Live monitoring will continue.</string>
+    <string name="stats_confirm_clear">Clear</string>
+    <string name="stats_cancel">Cancel</string>
+    <string name="stats_recent_logs_title">Recent Traffic Logs</string>
+    <string name="stats_empty_title">No traffic samples yet</string>
+    <string name="stats_empty_message">Keep the meter running to record download and upload history for graphs and CSV exports.</string>
+    <string name="stats_interface_breakdown">Interface Breakdown</string>
+    <string name="stats_export_success">Exported %1$d log entries to CSV.</string>
+    <string name="stats_export_empty">No logs available to export yet.</string>
+    <string name="stats_export_failed">Could not export CSV file.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Customize your speed meter &amp; indicators</string>
+    <string name="settings_section_quick_panel">Status Bar &amp; Quick Panel</string>
+    <string name="settings_quick_panel_toggle">Show Speed on Status Bar</string>
+    <string name="settings_quick_panel_desc">Persistent status bar speed icon &amp; quick panel readout</string>
+    <string name="settings_lock_screen_toggle">Show on Lock Screen</string>
+    <string name="settings_lock_screen_desc">Display live speed notification on the lock screen</string>
+    <string name="settings_auto_start_toggle">Start Monitoring on Launch</string>
+    <string name="settings_auto_start_desc">Begin tracking real-time speeds automatically</string>
+    <string name="settings_notification_denied">Notification permission is required to show speed on the status bar.</string>
+
+    <string name="settings_section_display">Display &amp; Appearance</string>
+    <string name="settings_view_mode_label">Meter View Mode</string>
+    <string name="settings_dark_theme_toggle">Dark Instrument Theme</string>
+    <string name="settings_dark_theme_desc">Always use the high-contrast obsidian telemetry palette</string>
+    <string name="settings_color_theme_label">Speed Indicator Text Color</string>
+    <string name="settings_color_theme_desc">Choose an accent color for live speed numbers</string>
+
+    <string name="settings_section_sampling">Refresh Interval</string>
+    <string name="settings_refresh_interval_desc">Controls how often combined speeds recalculate</string>
+
+    <string name="settings_section_interfaces">Network Interfaces</string>
+    <string name="settings_interfaces_desc">Toggle interfaces off to hide them from meter totals and breakdowns</string>
+    <string name="settings_hide_wifi">Hide Wi-Fi</string>
+    <string name="settings_hide_mobile">Hide Mobile Data</string>
+    <string name="settings_hide_ethernet">Hide Ethernet</string>
+    <string name="settings_hide_vpn">Hide VPN Traffic</string>
+
+    <string name="settings_section_data">Traffic Logs &amp; Export</string>
+    <string name="settings_retention_label">Log Retention</string>
+    <string name="settings_export_row_title">Export Logs to CSV</string>
+    <string name="settings_export_row_desc">Save all recorded samples to a spreadsheet file</string>
+    <string name="settings_clear_row_title">Clear All Saved Logs</string>
+    <string name="settings_clear_row_desc">Remove stored history from local database</string>
+
+    <!-- Data Limit & Alerts -->
+    <string name="limit_title">Data Limit &amp; Smart Alert</string>
+    <string name="limit_subtitle">Speed-aware warning before you hit your cap</string>
+    <string name="limit_enable_toggle">Enable Data Limit Alert</string>
+    <string name="limit_enable_desc">Tracks usage and pops up an alert at the top of screen</string>
+    <string name="limit_speed_aware_toggle">Speed-Aware Pre-Warning</string>
+    <string name="limit_speed_aware_desc">Warns earlier during fast downloads (e.g., 90 Mbps → alerts near 4.80 GB on 5 GB)</string>
+    <string name="limit_popup_toggle">Top Heads-Up Notification</string>
+    <string name="limit_popup_desc">Show a high-priority banner notification at the top</string>
+    <string name="limit_auto_open_toggle">Auto-Open Disconnect Panel</string>
+    <string name="limit_auto_open_desc">Open Wi-Fi / Internet panel automatically when limit is reached</string>
+    <string name="limit_action_submenu_title">When Data Limit Reached</string>
+    <string name="limit_action_submenu_desc">Choose whether to only alert or disconnect Wi-Fi / Internet</string>
+    <string name="limit_android10_note">On Android 10+, the system requires confirming Wi-Fi or mobile data off in the Internet Panel.</string>
+    <string name="limit_test_alert">Test Alert Popup</string>
+    <string name="limit_reset_usage">Reset Used</string>
+    <string name="limit_set_custom">Custom Limit</string>
+    <string name="limit_alert_channel_name">Data Limit Alerts</string>
+    <string name="limit_alert_channel_desc">High-priority top popup alerts when data usage approaches or reaches your configured limit.</string>
+    <string name="limit_action_disconnect">Disconnect</string>
+    <string name="limit_action_dismiss">Dismiss</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_app_logo">SpeedNet logo</string>
+    <string name="cd_download_arrow">Download speed</string>
+    <string name="cd_upload_arrow">Upload speed</string>
+    <string name="cd_network_wifi">Wi-Fi interface</string>
+    <string name="cd_network_mobile">Mobile data interface</string>
+    <string name="cd_network_ethernet">Ethernet interface</string>
+    <string name="cd_network_vpn">VPN interface</string>
+    <string name="cd_speed_gauge">Real-time combined speed gauge</string>
+    <string name="cd_traffic_chart">Traffic speed statistics graph</string>
+    <string name="cd_color_swatch">Select %1$s speed indicator color</string>
+</resources>
