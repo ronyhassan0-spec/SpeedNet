@@ -1,8 +1,9 @@
 name: 
   Build Android APK on: 
-push:
+    push:
   branches: 
-  [ main ] jobs: 
+  [ main ] 
+  jobs: 
   build: 
   runs-on: 
      ubuntu-latest steps: - name: Checkout code uses: 
